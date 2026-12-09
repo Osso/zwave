@@ -216,8 +216,8 @@ async fn cmd_nodes(client: &mut ZwaveClient, raw_json: bool, dead_only: bool) ->
     }
 
     println!(
-        "{:<5} {:<8} {:<7} {:<9} {:<8} {}",
-        "NODE", "STATUS", "READY", "LISTENING", "SLEEP", "LABEL"
+        "{:<5} {:<8} {:<7} {:<9} {:<8} LABEL",
+        "NODE", "STATUS", "READY", "LISTENING", "SLEEP"
     );
     for node in filtered {
         println!(
